@@ -162,6 +162,3 @@ Built in two stages (`01_create_table.sql` → `02_alter_table.sql`):
 
 ---
 
-## 📌 Reference
-
-Based on the **Campus Stationery Inventory** PostgreSQL project specification (`Campus_Stationery_Inventory.pdf`).
